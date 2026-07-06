@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import WelcomeMessage from './components/WelcomeMessage.vue'
+import taskList from './components/taskList.vue';
 </script>
 
 <template>
   <main>
-    <WelcomeMessage msg="Webエンジニアになろう講習会へようこそ" />
+    <taskList />
   </main>
 </template>
 
